@@ -1,43 +1,111 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Personal Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mutiara Assyifa Aulia | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <h1>Welcome to My Website</h1>
+    <nav>
+        <h2 class="logo">Mutiara.</h2>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#hobbies">Hobbies</a>
+            <a href="#favorites">Favorites</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
 
-    <p>
-        Hello! My name is Mutiara.
-        I am an Information Systems student.
-        Welcome to my personal website.
-    </p>
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <p class="welcome">WELCOME TO MY PERSONAL SPACE</p>
+            <h1>Hi, I'm <span>Mutiara Assyifa Aulia</span></h1>
+            <h3>Information Systems Student</h3>
+            <p>
+                Welcome to my little corner of the internet.
+                A place where I share my interests, stories,
+                and little things about myself.
+            </p>
+            <a href="#about" class="btn">Discover More</a>
+        </div>
 
-    <h2>About Me</h2>
-    <p>I am a student at Hamzanwadi University.</p>
+        <div class="hero-image">
+            <img src="mutiara.jpeg" alt="Foto Mutiara">
+        </div>
+    </section>
 
-    <h2>My Hobbies</h2>
-    <ul>
-        <li>Reading Books</li>
-        <li>Watching Movies</li>
-        <li>Traveling</li>
-        <li>Listening to Music</li>
-    </ul>
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>
+            Hello! My name is Mutiara Assyifa Aulia.
+            I am a student at Hamzanwadi University,
+            majoring in Information Systems.
+            I enjoy learning new things, exploring
+            creativity, and discovering new experiences.
+        </p>
+    </section>
 
-    <h2>My Favorite Website</h2>
-    <a href="https://github.com">
-        Visit GitHub
-    </a>
+    <section id="hobbies" class="section">
+        <h2>My Hobbies</h2>
 
-    <h2>My Photo</h2>
-    <img src="mutiara.jpeg" alt="Foto Mutiara">
-   
-    <h2>Contact Me</h2>
-    <input type="text" placeholder="Enter your name">
-    <button>Submit</button>
+        <div class="cards">
+            <div class="card">
+                <h3>📚 Reading</h3>
+                <p>I enjoy reading books and discovering stories.</p>
+            </div>
+
+            <div class="card">
+                <h3>🎬 Watching Movies</h3>
+                <p>I love watching movies and Korean dramas.</p>
+            </div>
+
+            <div class="card">
+                <h3>✈️ Travelling</h3>
+                <p>Exploring new places and collecting memories.</p>
+            </div>
+
+            <div class="card">
+                <h3>💄 Makeup</h3>
+                <p>Expressing creativity through makeup.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="favorites" class="section">
+        <h2>My Favorites</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>🎨 Favorite Color</h3>
+                <p>Pink</p>
+            </div>
+
+            <div class="card">
+                <h3>🎭 Favorite Drama</h3>
+                <p>Mr. Queen</p>
+            </div>
+
+            <div class="card">
+                <h3>🍜 Favorite Food</h3>
+                <p>Mie Ayam</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact">
+        <h2>Get in Touch</h2>
+        <p>Thank you for visiting my personal website!</p>
+        <a href="https://github.com" class="btn">Visit GitHub</a>
+    </section>
+
+    <footer>
+        <p>© 2026 Mutiara Assyifa Aulia. Made with love ♡</p>
+    </footer>
 
 </body>
 </html>
