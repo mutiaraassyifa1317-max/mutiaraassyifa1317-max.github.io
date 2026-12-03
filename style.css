@@ -271,6 +271,37 @@ section {
     animation: fadeInUp 1.2s ease both;
 }
 
+/* My Gallery */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.gallery-container img,
+.gallery-placeholder {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 18px;
+    background: #fce4ee;
+}
+
+.gallery-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #d98bab;
+    font-size: 45px;
+}
+
+@media (max-width: 600px) {
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+}
+
     
 
 section h2::after {
